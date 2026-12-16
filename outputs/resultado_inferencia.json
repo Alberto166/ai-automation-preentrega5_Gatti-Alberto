@@ -1,0 +1,10 @@
+{
+    "pregunta_ejemplo": "¿Cuál es el precio actual en USD y la variación en 24 horas de Solana?",
+    "JSON_resultado": {
+        "activo_consultado": "Solana (SOL)",
+        "precio_usd": 57.49,
+        "variacion_24h_pct": 1.96,
+        "respuesta_analitica": "El precio actual de Solana es $57.49 USD y su variación en 24h fue de 1.96%.",
+        "fuente_confirmada": true
+    }
+}
